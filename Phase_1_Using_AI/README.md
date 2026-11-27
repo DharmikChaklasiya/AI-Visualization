@@ -1,4 +1,4 @@
-# Phase I · AI-aided pair (Dharmik & Sarang)
+# Phase I · AI-aided pair (Dharmik & Saran)
 
 **Model:** [ProsusAI/finbert](https://huggingface.co/ProsusAI/finbert) · **Data:** [zeroshot/twitter-financial-news-sentiment](https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment), **train split** (9,543 tweets, not seen by FinBERT; same data as the human-only pair)
 **Mode:** black box: only FinBERT's inputs, outputs and softmax scores. The only other model is a small word2vec trained on the tweets themselves (02, suggested at the feedback session); FinBERT's internals are not used.
