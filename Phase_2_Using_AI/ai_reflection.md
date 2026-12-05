@@ -13,7 +13,7 @@ Detailed record: `ai-interactions/phase2_ai_pair_log.md`
 
 ## 1. How we used GenAI
 
-We used ChatGPT as a development and analysis assistant to move beyond a conventional accuracy score and investigate *how* FinBERT reached incorrect sentiment predictions. The AI helped us design the Phase II notebook, select Explainable AI (XAI) techniques, generate analysis code, and interpret the resulting plots.
+We used ChatGPT as a development and analysis assistant to move beyond a conventional accuracy score and investigate *how* FinBERT reached incorrect sentiment predictions. The AI helped us design the Phase II notebook, select Explainable AI (XAI) techniques, generate analysis code.
 
 We continued with the two Phase I error groups:
 
