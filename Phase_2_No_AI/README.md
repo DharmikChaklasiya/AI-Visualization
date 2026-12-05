@@ -64,8 +64,8 @@ To ensure a fair apples-to-apples comparison between both notebooks:
    - Run `finbert_shap_submission.ipynb` to generate `shap_outputs/group_shap_tokens.csv` and SHAP plots.
    - Run `ig_analysis_final.ipynb` to generate `ig_outputs/` and automatically merge `shap_outputs/group_shap_tokens.csv` in Section 7 for the 80-tweet IG vs. SHAP comparison.
 
----
-
+ 
 ## 5. Key findings at a glance
-- **Trigger-word reliance:** Both IG and SHAP confirm that FinBERT leans heavily on directional cue words. Correct predictions are driven by strong, clear cues (`down`, `misses`, `revenue`; `up`, `beats`), whereas disagreements often occur when a single cue (`gains`, `down`, `low`) or framing word (`after`, `vs`) outweighs context.
-- **Strong IG–SHAP agreement:** Across all 80 matched tweets (1,882 tokens), IG and SHAP achieve a median **60% top-5 token overlap** (3/5 tokens), **100% sign agreement** on shared top-5 tokens in every group, and a median per-tweet Pearson correlation of **$r = 0.684$** (highest on `Bearish -> Bearish` at `0.756`, lowest on `Bearish -> Bullish` at `0.640`).
+
+- - **Sentiment cues:** Both methods highlight tokens such as `down`, `misses`, `up`, and `beats`. In the Grubhub example, both methods assigned positive contributions to `gains` and `margin`, but they disagreed on `bear`. This supports the idea that individual cues can influence FinBERT’s predictions. How the model interpreted the full phrase remains open.
+- **IG–SHAP agreement:** Across the 80 matched tweets, the median top-five overlap was 60% (3 out of 5 token positions). In each group, the median per-tweet sign agreement on shared top-five positions was 100%, though individual tweets showed disagreements. The overall median per-tweet Pearson correlation was 0.684.
