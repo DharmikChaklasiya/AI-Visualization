@@ -7,6 +7,7 @@ Folder Structure:
 * Phase_1_report
 * Phase_2_No_AI
 * Phase_2_Using_AI
+* Phase_2_report
 * data
   includes datasets
   predictions from FinBert model for twitter dataset
