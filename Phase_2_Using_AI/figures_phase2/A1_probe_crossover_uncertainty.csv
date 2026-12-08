@@ -1,0 +1,5 @@
+pool,group,cross,cross_probability,cross_ci_lo,cross_ci_hi
+[CLS],bear→bull error,9,1.0,3.0,9.0
+[CLS],bull→bear error,1,1.0,1.0,3.0
+mean-pool,bear→bull error,7,1.0,0.0,8.0
+mean-pool,bull→bear error,0,1.0,0.0,0.0
