@@ -2,11 +2,11 @@
 AI &amp; Visualization Group Project
 
 Folder Structure:
-* Phase_1_No_AI
-* Phase_1_Using_AI
+* Phase_1_No_AI - Matthias Jenewein & Henry-Willy	Lechner
+* Phase_1_Using_AI - Dharmik Chaklasiya & Saranajjan Senthilkumar	
 * Phase_1_report
-* Phase_2_No_AI
-* Phase_2_Using_AI
+* Phase_2_No_AI - Dharmik Chaklasiya & Saranajjan Senthilkumar	
+* Phase_2_Using_AI - Matthias Jenewein & Henry-Willy	Lechner
 * Phase_2_report
 * data
   includes datasets
