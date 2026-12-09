@@ -1,0 +1,25 @@
+Juypter Notebook
+
+I appended the Juypter Notebook and the task description from model for Phase 2 and asked mostly for Feedback as the coding was mostly done already.
+
+"Please go trhough this notebook and summarise the key findings and the issues you have with. Fix bugs that you find, other findings can be discussed"
+
+"What other findings do you consider relevant"
+
+"Implement the Gradient convergence check, fix the scaling and PCA Problems as well as the issues with the masking Approach, clarify each affected line of code with #corrected".
+
+"How good is our notebook in supporting this base idea: We want to work in the direction of showing that the model predicts based on words, not necessarily sentences/context but i think thts clear from our discussison"
+
+
+
+
+Powerpoint-Presentation
+
+I appended the PowerPoint as well as the presentation guide
+
+"Rate the current structure of my powerpoints. Does it cover the most important aspects?
+
+"For slides 8-15 find good short sentences that i could use for presenting, also explain the hypotheses in a short way. E.g. H1) What words drive prediction for example.
+Formulate the sentences to be a bit more clear for the presentation and also a sentence About possible conclusions."
+
+"For the attention maps, doesnt it simply mean that for bull->error errors the downward cues influence the prediction in the same manner as in correcntly neg tweets? So I do not understand your point". 
